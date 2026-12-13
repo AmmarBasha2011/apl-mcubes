@@ -1,0 +1,20 @@
+{
+  "name": "mcubes",
+  "package": "pymcubes",
+  "version": "1.0.0",
+  "title": "مكتبة mcubes للغة APL",
+  "description": "مكتبة mcubes للغة APL. كلمات عربية للغة APL تلف حزمة mcubes.",
+  "entry": "mcubes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymcubes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcubes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcubes"
+}
